@@ -1,0 +1,20 @@
+{
+  "name": "python_troveclient",
+  "package": "python-troveclient",
+  "version": "1.0.0",
+  "title": "مكتبة python_troveclient — مكتبة troveclient للغة APL للغة APL",
+  "description": "مكتبة troveclient للغة APL. كلمات عربية للغة APL تلف حزمة troveclient.",
+  "entry": "python_troveclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-troveclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_troveclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_troveclient"
+}
