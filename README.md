@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة python_troveclient للغة APL
 
 مكتبة troveclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `troveclient`.
